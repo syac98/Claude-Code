@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "dcf-valuation": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "computedHash": "3bb24d0d97a5eeacb32eade993f2cafb094780c0505d6b700c0eb1261d18e724"
+    }
+  }
+}
